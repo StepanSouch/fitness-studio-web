@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="cs" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IRON & CORE Studio – soukromé fitness a osobní trenér</title>
+<meta name="claude:search" content="Česká landing page soukromého fitness studia a osobního trenéra IRON & CORE Studio. Tmavý design s oranžovými akcenty: výhody studia, ceník tréninkových balíčků, recenze klientů a rezervační formulář. Podobné webům fitness studií a personal trainerů.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink: '#0b0f14', panel: '#131a23', line: '#223041', accent: '#ff6a1a' },
+  fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'] }
+} } };
+</script>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
+body{background:#0b0f14;color:#e5e9ef}
+.ic{width:1.5rem;height:1.5rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.glow{background:radial-gradient(60% 60% at 70% 40%,rgba(255,106,26,.28),transparent 70%)}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+  <symbol id="i-act" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<!-- Navigace -->
+<header class="fixed inset-x-0 top-0 z-50 border-b border-line/70 bg-ink/85 backdrop-blur" style="padding-top:env(safe-area-inset-top,0px)">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+    <a href="#top" class="flex items-center gap-2 text-lg font-extrabold tracking-tight">
+      <svg class="ic text-accent" aria-hidden="true"><use href="#i-db"/></svg>IRON <span class="text-accent">&amp;</span> CORE
+    </a>
+    <nav class="hidden items-center gap-8 text-sm font-medium text-slate-300 lg:flex" aria-label="Hlavní navigace">
+      <a class="hover:text-white" href="#sluzby">Služby</a>
+      <a class="hover:text-white" href="#balicky">Tréninkové balíčky</a>
+      <a class="hover:text-white" href="#o-studiu">O studiu</a>
+      <a class="hover:text-white" href="#recenze">Recenze</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#rezervace" class="hidden rounded-full bg-accent px-5 py-2.5 text-sm font-bold text-ink transition hover:brightness-110 sm:inline-block">Rezervovat úvodní trénink</a>
+      <button id="burger" class="grid h-11 w-11 place-items-center rounded-lg border border-line lg:hidden" aria-label="Otevřít menu" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div id="mobnav" class="hidden border-t border-line bg-ink px-5 py-4 lg:hidden">
+    <div class="flex flex-col gap-1 text-slate-200">
+      <a class="py-3" href="#sluzby">Služby</a><a class="py-3" href="#balicky">Tréninkové balíčky</a>
+      <a class="py-3" href="#o-studiu">O studiu</a><a class="py-3" href="#recenze">Recenze</a>
+      <a href="#rezervace" class="mt-2 rounded-full bg-accent px-5 py-3 text-center font-bold text-ink">Rezervovat úvodní trénink</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="glow relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-2">
+    <div>
+      <p class="mb-5 inline-block rounded-full border border-line px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-accent">Soukromé fitness studio</p>
+      <h1 class="text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">Silnější tělo, čistá hlava. <span class="text-accent">Trénink bez přeplněných sálů.</span></h1>
+      <p class="mt-6 max-w-xl text-lg text-slate-400">U nás je každý trénink jen váš. Individuální přístup v soukromém studiu, kde se trenér věnuje výhradně vám, vašim cílům a vašemu tempu.</p>
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+        <a href="#rezervace" class="rounded-full bg-accent px-7 py-4 text-center font-bold text-ink transition hover:brightness-110">Chci zkušební trénink</a>
+        <a href="#balicky" class="rounded-full border border-line px-7 py-4 text-center font-semibold transition hover:border-accent hover:text-accent">Prohlédnout balíčky</a>
+      </div>
+    </div>
+    <!-- Sem vložte fotku: <img src="foto.jpg" alt="Trénink v IRON & CORE Studio" class="h-full w-full object-cover"> -->
+    <div class="relative aspect-[4/3] overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-panel via-ink to-[#1b0f08]">
+      <div class="absolute inset-0 grid place-items-center text-accent/90">
+        <svg class="h-40 w-40 sm:h-56 sm:w-56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><use href="#i-db"/></svg>
+      </div>
+      <p class="absolute bottom-4 left-5 text-xs font-semibold uppercase tracking-[0.3em] text-slate-500">Iron &amp; Core</p>
+    </div>
+  </div>
+</section>
+
+<!-- Výhody -->
+<section id="sluzby" class="mx-auto max-w-6xl px-5 py-20">
+  <div id="o-studiu" class="max-w-2xl">
+    <p class="text-sm font-semibold uppercase tracking-widest text-accent">Proč soukromé studio</p>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Žádný hluk, žádné čekání. Jen výsledky.</h2>
+  </div>
+  <div class="mt-12 grid gap-5 md:grid-cols-3">
+    <article class="rounded-2xl border border-line bg-panel p-7">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold">Soukromí a klid</h3>
+      <p class="mt-2 text-slate-400">Studio je během tréninku jen vaše. Žádné čekání na stroje, žádné pohledy, soustředíte se jen na sebe.</p>
+    </article>
+    <article class="rounded-2xl border border-line bg-panel p-7">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent"><svg class="ic" aria-hidden="true"><use href="#i-plan"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold">Plán na míru</h3>
+      <p class="mt-2 text-slate-400">Silový i kondiční trénink postavený podle vašich cílů, zdravotních možností a času, který máte.</p>
+    </article>
+    <article class="rounded-2xl border border-line bg-panel p-7">
+      <span class="grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent"><svg class="ic" aria-hidden="true"><use href="#i-act"/></svg></span>
+      <h3 class="mt-5 text-xl font-bold">Diagnostika a strava</h3>
+      <p class="mt-2 text-slate-400">Začínáme rozborem pohybu a složení těla. Trénink doplníme jídelníčkem, který zvládnete dodržet.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Ceník -->
+<section id="balicky" class="border-y border-line bg-panel/40 py-20">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="text-sm font-semibold uppercase tracking-widest text-accent">Tréninkové balíčky</p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Vyberte si start, který vám sedí</h2>
+    </div>
+    <div class="mt-12 grid items-stretch gap-5 md:grid-cols-3">
+      <article class="flex flex-col rounded-2xl border border-line bg-panel p-8">
+        <h3 class="text-lg font-bold">Jednorázový vstup / Diagnostika</h3>
+        <p class="mt-4 text-4xl font-extrabold">690 Kč</p>
+        <ul class="mt-6 flex-1 space-y-3 text-slate-300">
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Úvodní konzultace a cíle</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Diagnostika pohybu a postoje</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Ukázkový trénink</li>
+        </ul>
+        <a href="#rezervace" data-pkg="Jednorázový vstup / Diagnostika" class="mt-8 rounded-full border border-line px-6 py-3 text-center font-semibold transition hover:border-accent hover:text-accent">Rezervovat</a>
+      </article>
+      <article class="relative flex flex-col rounded-2xl border-2 border-accent bg-panel p-8 shadow-[0_0_60px_-15px_rgba(255,106,26,.5)] md:-my-4">
+        <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-accent px-4 py-1 text-xs font-extrabold uppercase tracking-wider text-ink">Nejoblíbenější</span>
+        <h3 class="text-lg font-bold">Balíček 10 tréninků</h3>
+        <p class="mt-4 text-4xl font-extrabold text-accent">5 900 Kč</p>
+        <p class="mt-1 text-sm text-slate-400">590 Kč za trénink</p>
+        <ul class="mt-6 flex-1 space-y-3 text-slate-300">
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>10 individuálních tréninků</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Plán na míru a jeho úpravy</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Sledování pokroku</li>
+        </ul>
+        <a href="#rezervace" data-pkg="Balíček 10 tréninků" class="mt-8 rounded-full bg-accent px-6 py-3 text-center font-bold text-ink transition hover:brightness-110">Vybrat balíček</a>
+      </article>
+      <article class="flex flex-col rounded-2xl border border-line bg-panel p-8">
+        <h3 class="text-lg font-bold">Měsíční transformace</h3>
+        <p class="mt-4 text-4xl font-extrabold">8 500 Kč</p>
+        <ul class="mt-6 flex-1 space-y-3 text-slate-300">
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>12 tréninků v jednom měsíci</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Jídelníček na míru</li>
+          <li class="flex gap-3"><svg class="ic text-accent" aria-hidden="true"><use href="#i-check"/></svg>Diagnostika na začátku i na konci</li>
+        </ul>
+        <a href="#rezervace" data-pkg="Měsíční transformace" class="mt-8 rounded-full border border-line px-6 py-3 text-center font-semibold transition hover:border-accent hover:text-accent">Rezervovat</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Recenze -->
+<section id="recenze" class="mx-auto max-w-6xl px-5 py-20">
+  <div class="max-w-2xl">
+    <p class="text-sm font-semibold uppercase tracking-widest text-accent">Recenze klientů</p>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Co říkají ti, kdo už začali</h2>
+  </div>
+  <div class="mt-12 grid gap-5 md:grid-cols-3">
+    <figure class="rounded-2xl border border-line bg-panel p-7">
+      <div class="flex gap-1 text-accent" role="img" aria-label="5 z 5 hvězdiček"><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg></div>
+      <blockquote class="mt-4 text-slate-300">„Do posilovny jsem se léta bála jít. Tady je klid, nikdo se nedívá a trenér mi vše trpělivě vysvětlil. Po třech měsících mě přestala bolet záda.“</blockquote>
+      <figcaption class="mt-5 text-sm font-semibold">Martina K. <span class="font-normal text-slate-500">· Balíček 10 tréninků</span></figcaption>
+    </figure>
+    <figure class="rounded-2xl border border-line bg-panel p-7">
+      <div class="flex gap-1 text-accent" role="img" aria-label="5 z 5 hvězdiček"><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg></div>
+      <blockquote class="mt-4 text-slate-300">„Měsíční transformace mi změnila rutinu. Jídelníček byl reálný, ne žádná hladovka, a za měsíc jsem měl o šest kilo míň a víc energie.“</blockquote>
+      <figcaption class="mt-5 text-sm font-semibold">Tomáš R. <span class="font-normal text-slate-500">· Měsíční transformace</span></figcaption>
+    </figure>
+    <figure class="rounded-2xl border border-line bg-panel p-7">
+      <div class="flex gap-1 text-accent" role="img" aria-label="5 z 5 hvězdiček"><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic fill-current" aria-hidden="true"><use href="#i-star"/></svg></div>
+      <blockquote class="mt-4 text-slate-300">„S dětmi a prací nemám čas čekat na stroje. Tady se trénuje přesně hodinu a podle plánu. Konečně něco, co se mi daří dodržet.“</blockquote>
+      <figcaption class="mt-5 text-sm font-semibold">Jana P. <span class="font-normal text-slate-500">· Balíček 10 tréninků</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Rezervace -->
+<section id="rezervace" class="border-t border-line bg-panel/40 py-20">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 lg:grid-cols-2">
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-widest text-accent">Kontakt a rezervace</p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Rezervujte si úvodní trénink</h2>
+      <p class="mt-4 text-slate-400">Napište nám a my se vám ozveme s nejbližším volným termínem.</p>
+      <form id="form" class="mt-8 space-y-5" novalidate>
+        <div>
+          <label for="f-name" class="mb-2 block text-sm font-medium">Jméno</label>
+          <input id="f-name" name="name" required autocomplete="name" class="w-full rounded-xl border border-line bg-ink px-4 py-3 outline-none focus:border-accent">
+        </div>
+        <div>
+          <label for="f-contact" class="mb-2 block text-sm font-medium">Telefon nebo e-mail</label>
+          <input id="f-contact" name="contact" required autocomplete="email" class="w-full rounded-xl border border-line bg-ink px-4 py-3 outline-none focus:border-accent">
+        </div>
+        <div>
+          <label for="f-pkg" class="mb-2 block text-sm font-medium">Balíček</label>
+          <select id="f-pkg" name="pkg" class="w-full rounded-xl border border-line bg-ink px-4 py-3 outline-none focus:border-accent">
+            <option>Jednorázový vstup / Diagnostika</option>
+            <option>Balíček 10 tréninků</option>
+            <option>Měsíční transformace</option>
+            <option>Zatím nevím, poraďte mi</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-note" class="mb-2 block text-sm font-medium">Poznámka</label>
+          <textarea id="f-note" name="note" rows="3" class="w-full rounded-xl border border-line bg-ink px-4 py-3 outline-none focus:border-accent" placeholder="Cíl, zdravotní omezení, vhodný čas…"></textarea>
+        </div>
+        <button type="submit" class="w-full rounded-full bg-accent px-7 py-4 font-bold text-ink transition hover:brightness-110">Odeslat rezervaci</button>
+        <p id="form-msg" role="status" class="hidden rounded-xl border border-accent/40 bg-accent/10 px-4 py-3 text-sm"></p>
+      </form>
+    </div>
+    <div class="space-y-5">
+      <div class="rounded-2xl border border-line bg-panel p-7">
+        <ul class="space-y-5">
+          <li class="flex gap-4"><svg class="ic mt-0.5 text-accent" aria-hidden="true"><use href="#i-pin"/></svg><div><p class="font-semibold">Adresa studia</p><p class="text-slate-400">Kovářská 24, 110 00 Praha 1</p></div></li>
+          <li class="flex gap-4"><svg class="ic mt-0.5 text-accent" aria-hidden="true"><use href="#i-clock"/></svg><div><p class="font-semibold">Otevírací doba</p><p class="text-slate-400">Po–Pá 6:00–21:00<br>So 8:00–14:00<br>Ne zavřeno</p></div></li>
+          <li class="flex gap-4"><svg class="ic mt-0.5 text-accent" aria-hidden="true"><use href="#i-phone"/></svg><div><p class="font-semibold">Telefon</p><p class="text-slate-400">+420 777 123 456</p></div></li>
+        </ul>
+      </div>
+      <!-- Sem vložte mapu (např. Google Maps iframe) -->
+      <div class="relative grid aspect-[16/10] place-items-center overflow-hidden rounded-2xl border border-line bg-[linear-gradient(135deg,#131a23,#0b0f14)]">
+        <div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(#223041 1px,transparent 1px),linear-gradient(90deg,#223041 1px,transparent 1px);background-size:36px 36px"></div>
+        <div class="relative text-center text-accent"><svg class="mx-auto h-10 w-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><use href="#i-pin"/></svg><p class="mt-2 text-sm font-semibold text-slate-300">Mapa studia</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Patička -->
+<footer class="border-t border-line py-12">
+  <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 md:flex-row md:items-center md:justify-between">
+    <div>
+      <p class="flex items-center gap-2 text-lg font-extrabold"><svg class="ic text-accent" aria-hidden="true"><use href="#i-db"/></svg>IRON <span class="text-accent">&amp;</span> CORE Studio</p>
+      <p class="mt-2 text-sm text-slate-500">© 2026 IRON &amp; CORE Studio. Všechna práva vyhrazena.</p>
+    </div>
+    <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-400" aria-label="Rychlé odkazy">
+      <a class="hover:text-white" href="#sluzby">Služby</a><a class="hover:text-white" href="#balicky">Balíčky</a><a class="hover:text-white" href="#recenze">Recenze</a><a class="hover:text-white" href="#rezervace">Kontakt</a>
+    </nav>
+    <div class="flex gap-3">
+      <a href="#" aria-label="Instagram" class="grid h-11 w-11 place-items-center rounded-full border border-line hover:border-accent hover:text-accent"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a>
+      <a href="#" aria-label="Facebook" class="grid h-11 w-11 place-items-center rounded-full border border-line hover:border-accent hover:text-accent"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const burger = document.getElementById('burger'), mob = document.getElementById('mobnav');
+burger.addEventListener('click', () => {
+  const open = mob.classList.toggle('hidden') === false;
+  burger.setAttribute('aria-expanded', open);
+});
+mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mob.classList.add('hidden'); burger.setAttribute('aria-expanded', 'false'); }));
+document.querySelectorAll('[data-pkg]').forEach(a => a.addEventListener('click', () => { document.getElementById('f-pkg').value = a.dataset.pkg; }));
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const msg = document.getElementById('form-msg');
+  const name = document.getElementById('f-name').value.trim(), contact = document.getElementById('f-contact').value.trim();
+  msg.classList.remove('hidden');
+  msg.textContent = (name && contact) ? 'Děkujeme, ' + name + '! Ozveme se vám co nejdříve.' : 'Vyplňte prosím jméno a telefon nebo e-mail.';
+});
+</script>
+</body>
+</html>
